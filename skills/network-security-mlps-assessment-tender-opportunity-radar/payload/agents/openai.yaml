@@ -1,0 +1,19 @@
+display_name: "网络安全等级保护测评招投标商机雷达"
+display_name_en: "Cybersecurity MLPS Assessment Opportunity Radar"
+short_description: "发现网络安全等级保护测评（等保测评）服务商机，核验测评对象范围、定级等级与验收条款"
+description: "查询网络安全等级保护测评（等保测评）服务的招标公告、中标（成交）结果、采购意向与变更澄清，覆盖等级保护测评、差距分析与整改后复测、年度测评与专项测评，以及等保咨询、定级备案支撑、整改建设配套与测评支撑服务。按项目类别、地区、时间、金额、采购人和企业筛选，输出项目清单、关键字段、公告原文链接与核验状态；默认全国近30天第1页，分析默认近6个月采样。测评对象与系统范围、定级等级、测评依据与内容、交付成果与验收要求一律以公告原文为准，不预设等级与结论。"
+default_prompt: "使用 $network-security-mlps-assessment-tender-opportunity-radar 查找网络安全等级保护测评商机，并依据公告核验测评对象与系统范围、定级等级、测评依据与内容、交付成果与验收要求、机构资质条件。"
+examples_zh:
+  - "查全国近30天网络安全等级保护测评（等保测评）服务招标公告，先看第1页。"
+  - "核验这份招标是否写明测评对象与系统数量、定级等级、测评依据与内容、交付成果与验收要求、机构资质条件。"
+  - "分析近6个月等保测评项目公告的地区分布，区分测评服务、咨询与整改配套、复测与运维，说明样本范围与限制。"
+examples_en:
+  - "Find cybersecurity classified protection assessment service tenders nationwide from the last 30 days and show the first page."
+  - "Verify whether this tender states the systems and counts in scope, protection grade, assessment criteria and content, deliverables and acceptance criteria, and required assessor qualifications."
+  - "Analyze the regional distribution of classified protection assessment tenders over the last six months, separating assessment services, consultancy and remediation support, and follow-up operations, and state the sample limits."
+interface:
+  display_name: "网络安全等级保护测评招投标商机雷达"
+  short_description: "发现网络安全等级保护测评（等保测评）服务商机，核验测评对象范围、定级等级与验收条款"
+  icon_small: "./assets/icon.png"
+  icon_large: "./assets/icon.svg"
+  default_prompt: "使用 $network-security-mlps-assessment-tender-opportunity-radar 查找并核验网络安全等级保护测评商机。"
